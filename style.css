@@ -1,0 +1,22 @@
+body { background: #fff5f7; font-family: 'Comic Sans MS', cursive; }
+.container { display: flex; gap: 20px; padding: 20px; justify-content: center; }
+
+.card {
+    width: 350px;
+    height: 220px;
+    background: white;
+    border: 5px solid #ffccd5;
+    border-radius: 20px;
+    padding: 15px;
+    position: relative;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.1);
+    margin-bottom: 10px;
+}
+
+.header { color: #ff8fa3; font-weight: bold; text-align: center; font-size: 1.2em; }
+.photo-box { width: 80px; height: 100px; border: 2px dashed #ccc; float: left; margin-top: 10px; }
+.info { margin-left: 100px; margin-top: 20px; font-size: 0.9em; }
+.barcode { font-family: 'Libre Barcode 39', cursive; font-size: 30px; text-align: center; margin-top: 10px; }
+
+/* สำหรับสติกเกอร์ (ตัวอย่าง) */
+.sticker-area { position: absolute; bottom: 10px; right: 10px; font-size: 20px; cursor: move; }
