@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>BCU Student Card Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="editor">
+            <h2>📝 กรอกข้อมูลนักศึกษา</h2>
+            <input type="text" id="inputName" placeholder="ชื่อ-นามสกุล">
+            <select id="inputLevel">
+                <option value="ปี 1">ปี 1 (Freshy)</option>
+                <option value="ปริญญาโท">ปริญญาโท</option>
+                <option value="ปริญญาเอก">ปริญญาเอก</option>
+            </select>
+            <input type="text" id="inputFaculty" placeholder="คณะ">
+            <input type="text" id="inputID" placeholder="รหัสนักศึกษา">
+            <input type="date" id="inputBirth" placeholder="วันเกิด">
+            
+            <button onclick="downloadCard()">📸 ดาวน์โหลดบัตร</button>
+        </div>
+
+        <div id="captureArea">
+            <div class="card front">
+                <div class="header">BENGCHANH UNIVERSITY</div>
+                <div class="photo-box">ใส่รูปที่นี่</div>
+                <div class="info">
+                    <p><b>Name:</b> <span id="viewName">.........</span></p>
+                    <p><b>ID:</b> <span id="viewID">.........</span></p>
+                    <p><b>Level:</b> <span id="viewLevel">ปี 1</span></p>
+                </div>
+                <div class="barcode" id="viewBarcode">|| ||| || |||</div>
+                <div class="footer">BCUCOMMU</div>
+            </div>
+            
+            <div class="card back">
+                <p>ระเบียบการใช้บัตร...</p>
+                <div class="sticker-area">🌸 ✨ 🎀</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
